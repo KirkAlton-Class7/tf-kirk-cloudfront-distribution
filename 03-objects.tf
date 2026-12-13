@@ -27,9 +27,9 @@ resource "aws_s3_object" "image" {
 
 resource "aws_s3_object" "image_2" {
   bucket       = aws_s3_bucket.website.id
-  key          = "image_2.jpg"
-  source       = "./image_2.jpg"
+  key          = "image-2.jpg"
+  source       = "./image-2.jpg"
   content_type = "image/jpeg"
 
-  etag = filemd5("./image_2.jpg")
+  etag = filemd5("./image-2.jpg")
 }
