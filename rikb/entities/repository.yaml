@@ -1,0 +1,22 @@
+---
+id: REPO-001
+type: repository
+name: tf-kirk-cloudfront-distribution
+purpose: The README introduction mentions Terraform, notes.
+repository_type:
+  - infrastructure as code
+languages_by_file_extension:
+  Terraform: 10
+  HTML: 2
+  Markdown: 1
+source_commit: 68ad19d6509b7e9ebbc0ca0f3b9fdd91fba9897e
+confidence: High for source presence
+evidence:
+  - EVID-001
+  - EVID-002
+  - EVID-003
+  - EVID-004
+unverified:
+  - Runtime configuration
+  - Deployed services
+  - Operational maturity
